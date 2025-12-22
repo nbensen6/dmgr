@@ -1,7 +1,5 @@
-"use client";
+import { redirect } from "next/navigation";
 
-import { PlannerLayout } from "@/components/bg3/planner/PlannerLayout";
-
-export default function PlannerPage() {
-  return <PlannerLayout />;
+export default function PlannerRedirect() {
+  redirect("/bg3/planner");
 }

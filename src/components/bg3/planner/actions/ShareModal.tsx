@@ -30,7 +30,7 @@ export function ShareModal({ onClose }: ShareModalProps) {
         equipment: plannerState.equipment,
       });
 
-      const url = `${window.location.origin}/planner/${result.id}`;
+      const url = `${window.location.origin}/bg3/planner/${result.id}`;
       setShareUrl(url);
     } catch (error) {
       console.error("Failed to share build:", error);

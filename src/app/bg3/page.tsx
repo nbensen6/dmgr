@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Swords, BookOpen, Users, Map, Sparkles, Shield, ScrollText, Wand2 } from "lucide-react";
+import { Swords, BookOpen, Users, Map, Sparkles, Shield, ScrollText, Wand2, Hammer } from "lucide-react";
 
 const BG3_CLASSES = [
   { name: "Barbarian", icon: "/bg3/classes/barbarian.png", character: "/bg3/characters/karlach.png", color: "from-red-700/80 to-red-900/90" },
@@ -25,6 +25,12 @@ const CATEGORIES = [
     title: "Builds",
     description: "Optimized builds for every class and playstyle. Solo, party, and multiclass options.",
     href: "/bg3/builds",
+  },
+  {
+    icon: Hammer,
+    title: "Build Planner",
+    description: "Create your own custom build with equipment, abilities, and level progression.",
+    href: "/bg3/planner",
   },
   {
     icon: BookOpen,
