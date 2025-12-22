@@ -85,47 +85,41 @@ export const IMPORTED_BG3_BUILDS: Omit<NewBG3Build, "authorId">[] = [
       }
     ],
     "equipment": {
+      "act1": [
+        { "slot": "Melee Weapon", "itemName": "Returning Pike", "notes": "Early thrown weapon from Goblin Camp" },
+        { "slot": "Ranged", "itemName": "Javelin +1", "notes": "Any +1 throwing weapon works" },
+        { "slot": "Armor", "itemName": "Leather Armour", "notes": "Go unarmored for Unarmored Defense" },
+        { "slot": "Helmet", "itemName": "Haste Helm", "notes": "Blighted Village - momentum at combat start" },
+        { "slot": "Gloves", "itemName": "Gloves of Power", "notes": "Goblin Camp - -1d4 to target saves" },
+        { "slot": "Boots", "itemName": "Boots of Speed", "notes": "Grymforge - double movement" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "+1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Amulet of Misty Step", "notes": "Underdark - mobility" },
+        { "slot": "Ring 1", "itemName": "Crusher's Ring", "notes": "Goblin Camp - movement on hit" },
+        { "slot": "Ring 2", "itemName": "Ring of Protection", "notes": "+1 AC and saves" }
+      ],
+      "act2": [
+        { "slot": "Melee Weapon", "itemName": "Nyrulna", "notes": "Circus of Last Days - legendary trident" },
+        { "slot": "Shield", "itemName": "Shield of Devotion", "notes": "Last Light Inn - Aid spell" },
+        { "slot": "Armor", "itemName": "Adamantine Splint Armour", "notes": "Grymforge - crit immunity" },
+        { "slot": "Helmet", "itemName": "Helmet of Arcane Acuity", "notes": "Moonrise - stacks on weapon hits" },
+        { "slot": "Gloves", "itemName": "Gauntlets of Hill Giant Strength", "notes": "If available from vendor" },
+        { "slot": "Boots", "itemName": "Linebreaker Boots", "notes": "Moonrise - Wrath on Dash" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "+1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Amulet of Branding", "notes": "Vulnerability to next attack" },
+        { "slot": "Ring 1", "itemName": "Ring of Free Action", "notes": "Moonrise - can't be restrained" },
+        { "slot": "Ring 2", "itemName": "Caustic Band", "notes": "Extra acid damage" }
+      ],
       "act3": [
-        {
-          "slot": "Equipment",
-          "itemName": "Nyrulna"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Viconia's Walking Fortress"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Boots of the Giants"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Helldusk Gloves"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Ring of Flinging"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Snow Burst Ring"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Vest of Soul Rejuvenation"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Bonespike Helmet"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Cloak of Displacement"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Amulet of Greater Health"
-        }
+        { "slot": "Melee Weapon", "itemName": "Nyrulna", "notes": "Legendary thrown trident - returns and explodes" },
+        { "slot": "Shield", "itemName": "Viconia's Walking Fortress", "notes": "House of Hope - Reflective Shell" },
+        { "slot": "Armor", "itemName": "Vest of Soul Rejuvenation", "notes": "Heals on enemy failed saves" },
+        { "slot": "Helmet", "itemName": "Bonespike Helmet", "notes": "Bone Collector - unarmored bonus" },
+        { "slot": "Gloves", "itemName": "Helldusk Gloves", "notes": "House of Hope - +1d6 fire damage" },
+        { "slot": "Boots", "itemName": "Boots of the Giants", "notes": "Giant's endurance" },
+        { "slot": "Cloak", "itemName": "Cloak of Displacement", "notes": "Attackers have disadvantage" },
+        { "slot": "Amulet", "itemName": "Amulet of Greater Health", "notes": "House of Hope - 23 CON" },
+        { "slot": "Ring 1", "itemName": "Ring of Flinging", "notes": "Extra throwing damage" },
+        { "slot": "Ring 2", "itemName": "Snow Burst Ring", "notes": "Cold damage on hit" }
       ]
     },
     "gameplayTips": "",
@@ -238,43 +232,38 @@ export const IMPORTED_BG3_BUILDS: Omit<NewBG3Build, "authorId">[] = [
       }
     ],
     "equipment": {
+      "act1": [
+        { "slot": "Weapon", "itemName": "Mourning Frost", "notes": "Combine 3 parts in Underdark/Grymforge - essential for cold builds" },
+        { "slot": "Armor", "itemName": "The Protecty Sparkswall", "notes": "Grymforge - lightning resistance and temp HP" },
+        { "slot": "Helmet", "itemName": "Circlet of Blasting", "notes": "Underdark - Scorching Ray 1/day" },
+        { "slot": "Gloves", "itemName": "Gloves of Missile Snaring", "notes": "Grymforge - reduce ranged damage" },
+        { "slot": "Boots", "itemName": "Boots of Stormy Clamour", "notes": "Underdark - Reverberation on conditions" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "Various - +1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Amulet of Misty Step", "notes": "Underdark - free Misty Step" },
+        { "slot": "Ring 1", "itemName": "Ring of Absolute Force", "notes": "Shattered Sanctum - Thunderwave" },
+        { "slot": "Ring 2", "itemName": "Crusher's Ring", "notes": "Goblin Camp - bonus movement on hit" }
+      ],
+      "act2": [
+        { "slot": "Weapon", "itemName": "Mourning Frost", "notes": "+1 cold damage, Frostbite spell" },
+        { "slot": "Armor", "itemName": "Potent Robe", "notes": "Last Light Inn - CHA to cantrip damage" },
+        { "slot": "Helmet", "itemName": "Hood of the Weave", "notes": "Moonrise - +2 Spell Save DC and Attack" },
+        { "slot": "Gloves", "itemName": "Gloves of Battlemage's Power", "notes": "Moonrise - Arcane Acuity on spell hits" },
+        { "slot": "Boots", "itemName": "Boots of Stormy Clamour", "notes": "Reverberation on conditions" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "+1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Amulet of Branding", "notes": "Moonrise - vulnerability on attacks" },
+        { "slot": "Ring 1", "itemName": "Callous Glow Ring", "notes": "Moonrise - extra Radiant to Illuminated" },
+        { "slot": "Ring 2", "itemName": "Ring of Mental Inhibition", "notes": "Moonrise - Mental Fatigue on failed saves" }
+      ],
       "act3": [
-        {
-          "slot": "Equipment",
-          "itemName": "Mourning Frost"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Potent Robe"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Birthright"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Quickspell Gloves"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Boots of Stormy Clamour"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Amulet of Greater Health"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Cloak of the Weave"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Callous Glow Ring"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Killer's Sweetheart"
-        }
+        { "slot": "Weapon", "itemName": "Mourning Frost", "notes": "Essential cold damage staff" },
+        { "slot": "Armor", "itemName": "Potent Robe", "notes": "+CHA to cantrip damage, temp HP" },
+        { "slot": "Helmet", "itemName": "Birthright", "notes": "Sorcerous Sundries - +2 CHA" },
+        { "slot": "Gloves", "itemName": "Quickspell Gloves", "notes": "Sorcerous Sundries - cantrip as bonus action" },
+        { "slot": "Boots", "itemName": "Boots of Stormy Clamour", "notes": "Reverberation on conditions" },
+        { "slot": "Cloak", "itemName": "Cloak of the Weave", "notes": "Sorcerous Sundries - +1 Spell Save DC, absorb magic" },
+        { "slot": "Amulet", "itemName": "Amulet of Greater Health", "notes": "House of Hope - 23 CON" },
+        { "slot": "Ring 1", "itemName": "Callous Glow Ring", "notes": "Extra Radiant to Illuminated enemies" },
+        { "slot": "Ring 2", "itemName": "Killer's Sweetheart", "notes": "Bhaal Temple - auto-crit after kill" }
       ]
     },
     "gameplayTips": "Phenomenal AOE damage dealer with incredible crowd control • Freeze enemies solid, make them slip and miss their turns • Ray of Frost machine gun = economical ice cannon • Cone of Cold = devastating ice shotgun blast",
@@ -372,39 +361,41 @@ export const IMPORTED_BG3_BUILDS: Omit<NewBG3Build, "authorId">[] = [
       }
     ],
     "equipment": {
+      "act1": [
+        { "slot": "Ranged Weapon", "itemName": "Longbow +1", "notes": "Any +1 longbow works" },
+        { "slot": "Melee Weapon", "itemName": "Shortsword +1", "notes": "Backup for sneak attacks" },
+        { "slot": "Armor", "itemName": "Studded Leather Armour +1", "notes": "Zhentarim or vendors" },
+        { "slot": "Helmet", "itemName": "Shadow of Menzoberranzan", "notes": "Underdark - invisibility" },
+        { "slot": "Gloves", "itemName": "Gloves of Archery", "notes": "Goblin Camp - +2 ranged damage" },
+        { "slot": "Boots", "itemName": "Boots of Speed", "notes": "Grymforge - double movement" },
+        { "slot": "Cloak", "itemName": "Cloak of Cunning Brume", "notes": "Grymforge - fog on disengage" },
+        { "slot": "Amulet", "itemName": "Amulet of Misty Step", "notes": "Underdark - free Misty Step" },
+        { "slot": "Ring 1", "itemName": "Caustic Band", "notes": "Underdark - +2 acid damage" },
+        { "slot": "Ring 2", "itemName": "Ring of Evasion", "notes": "DEX save advantage" }
+      ],
+      "act2": [
+        { "slot": "Ranged Weapon", "itemName": "Darkfire Shortbow", "notes": "Moonrise - Haste spell" },
+        { "slot": "Melee Weapon", "itemName": "Shortsword +1", "notes": "Backup weapon" },
+        { "slot": "Armor", "itemName": "Dark Justiciar Half-Plate", "notes": "Gauntlet of Shar - shadow powers" },
+        { "slot": "Helmet", "itemName": "Dark Justiciar Helmet", "notes": "Gauntlet of Shar - +1 DC in shadow" },
+        { "slot": "Gloves", "itemName": "Gloves of Archery", "notes": "+2 ranged damage" },
+        { "slot": "Boots", "itemName": "Disintegrating Night Walkers", "notes": "Sorcerous Sundries - Misty Step" },
+        { "slot": "Cloak", "itemName": "Cloak of Displacement", "notes": "Moonrise - attackers have disadvantage" },
+        { "slot": "Amulet", "itemName": "Amulet of Branding", "notes": "Moonrise - vulnerability" },
+        { "slot": "Ring 1", "itemName": "Risky Ring", "notes": "Moonrise - advantage on attacks" },
+        { "slot": "Ring 2", "itemName": "Caustic Band", "notes": "+2 acid damage" }
+      ],
       "act3": [
-        {
-          "slot": "Equipment",
-          "itemName": "Titanstring Bow"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Gontr Mael"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Bhaalist Armour"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Mask of Soul Perception"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Gloves of Dexterity"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Risky Ring"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Killer's Sweetheart"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Elixir of Bloodlust"
-        }
+        { "slot": "Ranged Weapon", "itemName": "Gontr Mael", "notes": "Steel Watcher - legendary bow" },
+        { "slot": "Backup Bow", "itemName": "Titanstring Bow", "notes": "Add STR to damage" },
+        { "slot": "Armor", "itemName": "Bhaalist Armour", "notes": "Bhaal Temple - Aura of Murder" },
+        { "slot": "Helmet", "itemName": "Mask of Soul Perception", "notes": "Devil's Fee - +2 attack/initiative" },
+        { "slot": "Gloves", "itemName": "Gloves of Dexterity", "notes": "Sorcerous Sundries - 18 DEX" },
+        { "slot": "Boots", "itemName": "Disintegrating Night Walkers", "notes": "Free Misty Step, immune to effects" },
+        { "slot": "Cloak", "itemName": "Cloak of Displacement", "notes": "Attackers have disadvantage" },
+        { "slot": "Amulet", "itemName": "Amulet of Greater Health", "notes": "House of Hope - 23 CON" },
+        { "slot": "Ring 1", "itemName": "Risky Ring", "notes": "Advantage on attacks" },
+        { "slot": "Ring 2", "itemName": "Killer's Sweetheart", "notes": "Bhaal Temple - auto-crit after kill" }
       ]
     },
     "gameplayTips": "The STRONGEST build for solo Honor Mode — can clear without taking a single hit • Online from level 3 with two attacks and +3 initiative • 50-100 damage in Act 1, three-digit nova in Act 2, four-digit nova in Act 3 • Darkness + Hide = complete invulnerability (enemies skip their turns) • No long resting required — perfect for challenge runs",
@@ -523,27 +514,39 @@ export const IMPORTED_BG3_BUILDS: Omit<NewBG3Build, "authorId">[] = [
       }
     ],
     "equipment": {
+      "act1": [
+        { "slot": "Melee Weapon", "itemName": "Everburn Blade", "notes": "Nautiloid - free greatsword with fire" },
+        { "slot": "Armor", "itemName": "Adamantine Splint Armour", "notes": "Grymforge - crit immunity essential" },
+        { "slot": "Helmet", "itemName": "Grymskull Helm", "notes": "Grymforge - crit immunity, fire resistance" },
+        { "slot": "Gloves", "itemName": "Gloves of Power", "notes": "Goblin Camp - -1d4 to saves" },
+        { "slot": "Boots", "itemName": "Boots of Speed", "notes": "Grymforge - double movement" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "Various - +1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Amulet of Misty Step", "notes": "Underdark - mobility" },
+        { "slot": "Ring 1", "itemName": "Crusher's Ring", "notes": "Goblin Camp - movement on hit" },
+        { "slot": "Ring 2", "itemName": "Ring of Protection", "notes": "+1 AC and saves" },
+        { "slot": "Shield", "itemName": "Shield +1", "notes": "For defensive fights" }
+      ],
+      "act2": [
+        { "slot": "Melee Weapon", "itemName": "Sword of Chaos", "notes": "Moonrise - heal on hit" },
+        { "slot": "Armor", "itemName": "Adamantine Splint Armour", "notes": "Crit immunity" },
+        { "slot": "Helmet", "itemName": "Grymskull Helm", "notes": "Crit immunity" },
+        { "slot": "Gloves", "itemName": "Gauntlets of Hill Giant Strength", "notes": "Vendor - 23 STR" },
+        { "slot": "Boots", "itemName": "Linebreaker Boots", "notes": "Moonrise - Wrath on Dash" },
+        { "slot": "Cloak", "itemName": "Cloak of Displacement", "notes": "Moonrise - attackers disadvantage" },
+        { "slot": "Amulet", "itemName": "Amulet of Branding", "notes": "Moonrise - vulnerability" },
+        { "slot": "Ring 1", "itemName": "Ring of Free Action", "notes": "Moonrise - can't be restrained" },
+        { "slot": "Ring 2", "itemName": "Caustic Band", "notes": "+2 acid damage" }
+      ],
       "act3": [
-        {
-          "slot": "Equipment",
-          "itemName": "Balduran's Giantslayer"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Helldusk Armor"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Helm of Balduran"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Gauntlets of Hill Giant Strength"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Killer's Sweetheart"
-        }
+        { "slot": "Melee Weapon", "itemName": "Balduran's Giantslayer", "notes": "Wyrmway - doubles STR mod, Giant Form" },
+        { "slot": "Armor", "itemName": "Helldusk Armour", "notes": "House of Hope - 21 AC, fire damage" },
+        { "slot": "Helmet", "itemName": "Helm of Balduran", "notes": "Wyrmway - crit immunity, heal per turn" },
+        { "slot": "Gloves", "itemName": "Gauntlets of Hill Giant Strength", "notes": "23 STR" },
+        { "slot": "Boots", "itemName": "Helldusk Boots", "notes": "House of Hope - teleport, ignore terrain" },
+        { "slot": "Cloak", "itemName": "Cloak of Displacement", "notes": "Attackers have disadvantage" },
+        { "slot": "Amulet", "itemName": "Amulet of Greater Health", "notes": "House of Hope - 23 CON" },
+        { "slot": "Ring 1", "itemName": "Killer's Sweetheart", "notes": "Bhaal Temple - auto-crit after kill" },
+        { "slot": "Ring 2", "itemName": "Ring of Free Action", "notes": "Can't be restrained" }
       ]
     },
     "gameplayTips": "The quintessential martial powerhouse — simple, devastating, effective • Strong from level 1 with almost no gear competition • Three attacks at level 11 + Action Surge = one-turn even Raphael • Perfect for any player, especially beginners",
@@ -642,27 +645,35 @@ export const IMPORTED_BG3_BUILDS: Omit<NewBG3Build, "authorId">[] = [
       }
     ],
     "equipment": {
+      "act1": [
+        { "slot": "Armor", "itemName": "None", "notes": "Go unarmored for Unarmored Defense (10+DEX+WIS)" },
+        { "slot": "Helmet", "itemName": "Haste Helm", "notes": "Blighted Village - momentum at combat start" },
+        { "slot": "Gloves", "itemName": "Bracers of Defence", "notes": "Grymforge - +2 AC when unarmored" },
+        { "slot": "Boots", "itemName": "Boots of Speed", "notes": "Grymforge - double movement" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "+1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Amulet of Misty Step", "notes": "Underdark - gap closer" },
+        { "slot": "Ring 1", "itemName": "Crusher's Ring", "notes": "Goblin Camp - movement on hit" },
+        { "slot": "Ring 2", "itemName": "Ring of Evasion", "notes": "Advantage on DEX saves" }
+      ],
+      "act2": [
+        { "slot": "Armor", "itemName": "None", "notes": "Stay unarmored for AC bonus" },
+        { "slot": "Helmet", "itemName": "Dark Justiciar Helmet", "notes": "Gauntlet of Shar - shadow bonus" },
+        { "slot": "Gloves", "itemName": "Bracers of Defence", "notes": "+2 AC unarmored" },
+        { "slot": "Boots", "itemName": "Boots of Psionic Movement", "notes": "Mind Flayer Colony - fly" },
+        { "slot": "Cloak", "itemName": "Cloak of Displacement", "notes": "Moonrise - attackers disadvantage" },
+        { "slot": "Amulet", "itemName": "Amulet of Branding", "notes": "Moonrise - vulnerability" },
+        { "slot": "Ring 1", "itemName": "Ring of Free Action", "notes": "Moonrise - can't be restrained" },
+        { "slot": "Ring 2", "itemName": "Caustic Band", "notes": "+2 acid damage on unarmed" }
+      ],
       "act3": [
-        {
-          "slot": "Equipment",
-          "itemName": "Gloves of Soul Catching"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Bonespike Helmet"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Boots of Uninhibited Kushigo"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Resonance Stone"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Hill Giant Elixir"
-        }
+        { "slot": "Armor", "itemName": "None", "notes": "Unarmored Defense" },
+        { "slot": "Helmet", "itemName": "Bonespike Helmet", "notes": "Bone Collector - unarmored AC/saves" },
+        { "slot": "Gloves", "itemName": "Gloves of Soul Catching", "notes": "Wyrmway - +1d10 force, heal 10 per hit" },
+        { "slot": "Boots", "itemName": "Boots of Uninhibited Kushigo", "notes": "Lower City - WIS to unarmed damage" },
+        { "slot": "Cloak", "itemName": "Cloak of Displacement", "notes": "Attackers have disadvantage" },
+        { "slot": "Amulet", "itemName": "Amulet of Greater Health", "notes": "House of Hope - 23 CON" },
+        { "slot": "Ring 1", "itemName": "Killer's Sweetheart", "notes": "Bhaal Temple - auto-crit after kill" },
+        { "slot": "Ring 2", "itemName": "Ring of Free Action", "notes": "Can't be restrained" }
       ]
     },
     "gameplayTips": "Massive single-target damage with insane action economy • Zero gear requirements — you don't need equipment to be effective • Ki points refresh on short rest for sustained damage • Stunning Strike deletes enemy turns, Flurry knocks them prone",
@@ -776,27 +787,41 @@ export const IMPORTED_BG3_BUILDS: Omit<NewBG3Build, "authorId">[] = [
       }
     ],
     "equipment": {
+      "act1": [
+        { "slot": "Melee Weapon", "itemName": "Shortsword +1", "notes": "Finesse for sneak attack" },
+        { "slot": "Offhand", "itemName": "Shortsword +1", "notes": "Dual wield for bonus attacks" },
+        { "slot": "Armor", "itemName": "Leather Armour", "notes": "Go unarmored or light armor" },
+        { "slot": "Helmet", "itemName": "Haste Helm", "notes": "Blighted Village - momentum at start" },
+        { "slot": "Gloves", "itemName": "Gloves of Power", "notes": "Goblin Camp - -1d4 to saves" },
+        { "slot": "Boots", "itemName": "Boots of Speed", "notes": "Grymforge - double movement" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "+1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Amulet of Misty Step", "notes": "Underdark - gap closer" },
+        { "slot": "Ring 1", "itemName": "Crusher's Ring", "notes": "Goblin Camp - movement on hit" },
+        { "slot": "Ring 2", "itemName": "Caustic Band", "notes": "Underdark - +2 acid damage" }
+      ],
+      "act2": [
+        { "slot": "Melee Weapon", "itemName": "Sword of Chaos", "notes": "Moonrise - heal on hit" },
+        { "slot": "Offhand", "itemName": "Crimson Mischief", "notes": "If available - piercing damage" },
+        { "slot": "Armor", "itemName": "Dark Justiciar Half-Plate", "notes": "Gauntlet of Shar - shadow powers" },
+        { "slot": "Helmet", "itemName": "Dark Justiciar Helmet", "notes": "Gauntlet of Shar - shadow DC" },
+        { "slot": "Gloves", "itemName": "Dark Justiciar Gauntlets", "notes": "Gauntlet of Shar - necrotic" },
+        { "slot": "Boots", "itemName": "Dark Justiciar Boots", "notes": "Gauntlet of Shar - shadow teleport" },
+        { "slot": "Cloak", "itemName": "Cloak of Displacement", "notes": "Moonrise - disadvantage" },
+        { "slot": "Amulet", "itemName": "Amulet of Branding", "notes": "Moonrise - vulnerability" },
+        { "slot": "Ring 1", "itemName": "Risky Ring", "notes": "Moonrise - advantage on attacks" },
+        { "slot": "Ring 2", "itemName": "Caustic Band", "notes": "+2 acid damage" }
+      ],
       "act3": [
-        {
-          "slot": "Equipment",
-          "itemName": "Bloodthirst"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Rhapsody"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Bhaalist Armor"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Gloves of Soul Catching"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Cloud Giant Elixir"
-        }
+        { "slot": "Melee Weapon", "itemName": "Bloodthirst", "notes": "Orin - true strike, +1d6 damage" },
+        { "slot": "Offhand", "itemName": "Rhapsody", "notes": "Cazador - +1 per kill, stacking" },
+        { "slot": "Armor", "itemName": "Bhaalist Armour", "notes": "Bhaal Temple - Aura of Murder" },
+        { "slot": "Helmet", "itemName": "Sarevok's Horned Helmet", "notes": "Bhaal Temple - crit threshold -1" },
+        { "slot": "Gloves", "itemName": "Gloves of Soul Catching", "notes": "Wyrmway - +1d10 force, heal" },
+        { "slot": "Boots", "itemName": "Helldusk Boots", "notes": "House of Hope - teleport" },
+        { "slot": "Cloak", "itemName": "Cloak of Displacement", "notes": "Attackers have disadvantage" },
+        { "slot": "Amulet", "itemName": "Amulet of Greater Health", "notes": "House of Hope - 23 CON" },
+        { "slot": "Ring 1", "itemName": "Killer's Sweetheart", "notes": "Bhaal Temple - auto-crit" },
+        { "slot": "Ring 2", "itemName": "Ring of Regeneration", "notes": "Passive healing" }
       ]
     },
     "gameplayTips": "Deadly melee powerhouse combining Barbarian fury with Rogue precision • Thief's extra bonus action synergizes perfectly with Frenzy Strike • Reckless Attack guarantees Sneak Attack every turn • Four attacks with advantage = constant crits, Brutal Critical devastates",
@@ -910,43 +935,38 @@ export const IMPORTED_BG3_BUILDS: Omit<NewBG3Build, "authorId">[] = [
       }
     ],
     "equipment": {
+      "act1": [
+        { "slot": "Melee Weapon", "itemName": "Rapier +1", "notes": "Any finesse weapon for CHA attacks via Hexblade" },
+        { "slot": "Armor", "itemName": "Studded Leather Armour +1", "notes": "Light armor with decent AC" },
+        { "slot": "Helmet", "itemName": "Shadow of Menzoberranzan", "notes": "Underdark - invisibility, stealth bonus" },
+        { "slot": "Gloves", "itemName": "Gloves of Thievery", "notes": "Zhentarim - advantage on Sleight of Hand" },
+        { "slot": "Boots", "itemName": "Boots of Speed", "notes": "Grymforge - double movement" },
+        { "slot": "Cloak", "itemName": "Cloak of Cunning Brume", "notes": "Grymforge - fog on disengage" },
+        { "slot": "Amulet", "itemName": "Amulet of Misty Step", "notes": "Underdark - free Misty Step" },
+        { "slot": "Ring 1", "itemName": "Crusher's Ring", "notes": "Goblin Camp - movement on hit" },
+        { "slot": "Ring 2", "itemName": "Caustic Band", "notes": "Underdark - +2 acid damage" }
+      ],
+      "act2": [
+        { "slot": "Melee Weapon", "itemName": "Sorrow", "notes": "Sharran Sanctuary - +Ensnaring Strike" },
+        { "slot": "Armor", "itemName": "Dark Justiciar Half-Plate", "notes": "Gauntlet of Shar - shadow powers" },
+        { "slot": "Helmet", "itemName": "Dark Justiciar Helmet", "notes": "Gauntlet of Shar - +1 DC in shadow" },
+        { "slot": "Gloves", "itemName": "Dark Justiciar Gauntlets", "notes": "Gauntlet of Shar - necrotic damage" },
+        { "slot": "Boots", "itemName": "Dark Justiciar Boots", "notes": "Gauntlet of Shar - shadow teleport" },
+        { "slot": "Cloak", "itemName": "Shade-Slayer Cloak", "notes": "Gauntlet of Shar - crit on surprised" },
+        { "slot": "Amulet", "itemName": "Corvid Token", "notes": "Gauntlet of Shar - shadow powers" },
+        { "slot": "Ring 1", "itemName": "Risky Ring", "notes": "Moonrise - advantage on attacks" },
+        { "slot": "Ring 2", "itemName": "Caustic Band", "notes": "+2 acid damage" }
+      ],
       "act3": [
-        {
-          "slot": "Equipment",
-          "itemName": "Sorrow"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Covert Cowl"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Shade-Slayer Cloak"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Corvid Token"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Armor of Persistence"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Helldusk Gloves"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Disintegrating Night Walkers"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Killer's Sweetheart"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Caustic Band"
-        }
+        { "slot": "Melee Weapon", "itemName": "Sorrow", "notes": "Glaive with Ensnaring Strike" },
+        { "slot": "Armor", "itemName": "Armor of Persistence", "notes": "Lower City - Blade Ward, resistance" },
+        { "slot": "Helmet", "itemName": "Covert Cowl", "notes": "Rivington - crit invisible" },
+        { "slot": "Gloves", "itemName": "Helldusk Gloves", "notes": "House of Hope - +1d6 fire" },
+        { "slot": "Boots", "itemName": "Disintegrating Night Walkers", "notes": "Sorcerous Sundries - Misty Step, immune" },
+        { "slot": "Cloak", "itemName": "Shade-Slayer Cloak", "notes": "Crit on surprised enemies" },
+        { "slot": "Amulet", "itemName": "Corvid Token", "notes": "Shadow powers" },
+        { "slot": "Ring 1", "itemName": "Killer's Sweetheart", "notes": "Bhaal Temple - auto-crit after kill" },
+        { "slot": "Ring 2", "itemName": "Caustic Band", "notes": "+2 acid damage" }
       ]
     },
     "gameplayTips": "Shadow Kai warrior devoted to the Raven Queen • Excels at ambush tactics with devastating opening-round damage • Devil's Sight lets you fight unseen in magical darkness • Advantage on all attacks, disadvantage on all attacks against you",
@@ -1060,47 +1080,41 @@ export const IMPORTED_BG3_BUILDS: Omit<NewBG3Build, "authorId">[] = [
       }
     ],
     "equipment": {
+      "act1": [
+        { "slot": "Weapon", "itemName": "Staff of Crones", "notes": "Hag - Ray of Sickness" },
+        { "slot": "Shield", "itemName": "Shield +1", "notes": "Any +1 shield" },
+        { "slot": "Armor", "itemName": "Leather Armour", "notes": "Basic light armor until medium" },
+        { "slot": "Helmet", "itemName": "Circlet of Blasting", "notes": "Underdark - Scorching Ray" },
+        { "slot": "Gloves", "itemName": "Gloves of Belligerent Skies", "notes": "Underdark - Reverberation" },
+        { "slot": "Boots", "itemName": "Boots of Stormy Clamour", "notes": "Underdark - Reverberation on conditions" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "+1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Amulet of Misty Step", "notes": "Underdark - mobility" },
+        { "slot": "Ring 1", "itemName": "Ring of Absolute Force", "notes": "Shattered Sanctum - Thunderwave" },
+        { "slot": "Ring 2", "itemName": "Crusher's Ring", "notes": "Goblin Camp - movement" }
+      ],
+      "act2": [
+        { "slot": "Weapon", "itemName": "Staff of Arcane Blessing", "notes": "Last Light - Bless without concentration" },
+        { "slot": "Shield", "itemName": "Viconia's Walking Fortress", "notes": "Gauntlet of Shar - Reflective Shell" },
+        { "slot": "Armor", "itemName": "Luminous Armour", "notes": "Last Light - Radiating Orb on radiant" },
+        { "slot": "Helmet", "itemName": "Hood of the Weave", "notes": "Moonrise - +2 Spell DC" },
+        { "slot": "Gloves", "itemName": "Luminous Gloves", "notes": "Last Light - Radiating Orb" },
+        { "slot": "Boots", "itemName": "Boots of Stormy Clamour", "notes": "Reverberation on conditions" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "+1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Amulet of Branding", "notes": "Moonrise - vulnerability" },
+        { "slot": "Ring 1", "itemName": "Coruscation Ring", "notes": "Last Light - Radiating Orb" },
+        { "slot": "Ring 2", "itemName": "Callous Glow Ring", "notes": "Moonrise - radiant to illuminated" }
+      ],
       "act3": [
-        {
-          "slot": "Equipment",
-          "itemName": "Markoheshkir"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Viconia's Walking Fortress"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Armor of Agility"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Holy Lance Helm"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Luminous Gloves"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Boots of Stormy Clamour"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Cloak of the Weave"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Amulet of Greater Health"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Coruscation Ring"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Callous Glow Ring"
-        }
+        { "slot": "Weapon", "itemName": "Markoheshkir", "notes": "Sorcerous Sundries - legendary staff" },
+        { "slot": "Shield", "itemName": "Viconia's Walking Fortress", "notes": "Reflective Shell" },
+        { "slot": "Armor", "itemName": "Armour of Agility", "notes": "House of Hope - 17 + full DEX" },
+        { "slot": "Helmet", "itemName": "Holy Lance Helm", "notes": "Lower City - radiant on crits" },
+        { "slot": "Gloves", "itemName": "Luminous Gloves", "notes": "Radiating Orb on radiant" },
+        { "slot": "Boots", "itemName": "Boots of Stormy Clamour", "notes": "Reverberation on conditions" },
+        { "slot": "Cloak", "itemName": "Cloak of the Weave", "notes": "Sorcerous Sundries - +1 DC" },
+        { "slot": "Amulet", "itemName": "Amulet of Greater Health", "notes": "House of Hope - 23 CON" },
+        { "slot": "Ring 1", "itemName": "Coruscation Ring", "notes": "Radiating Orb on spell damage" },
+        { "slot": "Ring 2", "itemName": "Callous Glow Ring", "notes": "Extra radiant to illuminated" }
       ]
     },
     "gameplayTips": "",
@@ -1198,39 +1212,39 @@ export const IMPORTED_BG3_BUILDS: Omit<NewBG3Build, "authorId">[] = [
       }
     ],
     "equipment": {
+      "act1": [
+        { "slot": "Weapon", "itemName": "Staff of Crones", "notes": "Hag - Ray of Sickness" },
+        { "slot": "Armor", "itemName": "Leather Armour", "notes": "Light armor for casting" },
+        { "slot": "Helmet", "itemName": "Circlet of Blasting", "notes": "Underdark - Scorching Ray" },
+        { "slot": "Gloves", "itemName": "Gloves of Power", "notes": "Goblin Camp - -1d4 to saves" },
+        { "slot": "Boots", "itemName": "Spiderstep Boots", "notes": "Whispering Depths - web immunity" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "+1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Broodmother's Revenge", "notes": "Underdark spider area - poison on heal" },
+        { "slot": "Ring 1", "itemName": "Ring of Absolute Force", "notes": "Shattered Sanctum - Thunderwave" },
+        { "slot": "Ring 2", "itemName": "Crusher's Ring", "notes": "Goblin Camp - movement" }
+      ],
+      "act2": [
+        { "slot": "Weapon", "itemName": "Staff of Arcane Blessing", "notes": "Last Light - Bless" },
+        { "slot": "Armor", "itemName": "Poisoner's Robe", "notes": "Moonrise - poison damage bonus" },
+        { "slot": "Helmet", "itemName": "Hood of the Weave", "notes": "Moonrise - +2 DC" },
+        { "slot": "Gloves", "itemName": "Gloves of Battlemage's Power", "notes": "Moonrise - Arcane Acuity" },
+        { "slot": "Boots", "itemName": "Boots of Striding", "notes": "Moonrise - momentum on concentration" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "+1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Broodmother's Revenge", "notes": "Poison on healing received" },
+        { "slot": "Ring 1", "itemName": "Poisoner's Ring", "notes": "Moonrise - poison DC bonus" },
+        { "slot": "Ring 2", "itemName": "Ring of Mental Inhibition", "notes": "Mental Fatigue on failed saves" }
+      ],
       "act3": [
-        {
-          "slot": "Equipment",
-          "itemName": "Armour of the Sporekeeper"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Poisoner's Robe"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Poisoner's Gloves"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Poisoner's Ring"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Broodmother's Revenge"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Staff of Crones"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Pale Oak"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Boots of Striding"
-        }
+        { "slot": "Weapon", "itemName": "Pale Oak", "notes": "Emerald Grove vendor - Faithwarden's Vines" },
+        { "slot": "Backup Staff", "itemName": "Staff of Crones", "notes": "Ray of Sickness" },
+        { "slot": "Armor", "itemName": "Armour of the Sporekeeper", "notes": "Undercity - biohazard aura" },
+        { "slot": "Helmet", "itemName": "Hood of the Weave", "notes": "+2 Spell Save DC" },
+        { "slot": "Gloves", "itemName": "Poisoner's Gloves", "notes": "Sorcerous Sundries - poison on attacks" },
+        { "slot": "Boots", "itemName": "Boots of Striding", "notes": "Momentum on concentration" },
+        { "slot": "Cloak", "itemName": "Cloak of the Weave", "notes": "Sorcerous Sundries - +1 DC" },
+        { "slot": "Amulet", "itemName": "Broodmother's Revenge", "notes": "Poison on healing received" },
+        { "slot": "Ring 1", "itemName": "Poisoner's Ring", "notes": "Poison DC bonus" },
+        { "slot": "Ring 2", "itemName": "Ring of Free Action", "notes": "Can't be restrained" }
       ]
     },
     "gameplayTips": "",
@@ -1327,23 +1341,39 @@ export const IMPORTED_BG3_BUILDS: Omit<NewBG3Build, "authorId">[] = [
       }
     ],
     "equipment": {
+      "act1": [
+        { "slot": "Weapon", "itemName": "Staff of Crones", "notes": "Hag - Ray of Sickness" },
+        { "slot": "Armor", "itemName": "Scale Mail", "notes": "Medium armor for Cleric" },
+        { "slot": "Helmet", "itemName": "Circlet of Blasting", "notes": "Underdark - Scorching Ray" },
+        { "slot": "Gloves", "itemName": "Gloves of Power", "notes": "Goblin Camp - -1d4 to saves" },
+        { "slot": "Boots", "itemName": "Boots of Aid and Comfort", "notes": "Grymforge - temp HP on healing" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "+1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Amulet of Misty Step", "notes": "Underdark - mobility" },
+        { "slot": "Ring 1", "itemName": "Ring of Absolute Force", "notes": "Shattered Sanctum - Thunderwave" },
+        { "slot": "Ring 2", "itemName": "Crusher's Ring", "notes": "Goblin Camp - movement" }
+      ],
+      "act2": [
+        { "slot": "Weapon", "itemName": "Staff of Arcane Blessing", "notes": "Last Light - Bless" },
+        { "slot": "Armor", "itemName": "Luminous Armour", "notes": "Last Light - Radiating Orb" },
+        { "slot": "Helmet", "itemName": "Hood of the Weave", "notes": "Moonrise - +2 DC" },
+        { "slot": "Gloves", "itemName": "Gloves of Battlemage's Power", "notes": "Moonrise - Arcane Acuity" },
+        { "slot": "Boots", "itemName": "Boots of Striding", "notes": "Moonrise - momentum" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "+1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Amulet of the Devout", "notes": "Moonrise - +2 DC, extra Channel" },
+        { "slot": "Ring 1", "itemName": "Coruscation Ring", "notes": "Last Light - Radiating Orb" },
+        { "slot": "Ring 2", "itemName": "Callous Glow Ring", "notes": "Moonrise - radiant damage" }
+      ],
       "act3": [
-        {
-          "slot": "Equipment",
-          "itemName": "Staff of Cherished Necromancy"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Markoheshkir"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Amulet of the Devout"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Luminous Armor"
-        }
+        { "slot": "Weapon", "itemName": "Staff of Cherished Necromancy", "notes": "House of Hope - necromancy power" },
+        { "slot": "Backup", "itemName": "Markoheshkir", "notes": "Sorcerous Sundries - legendary" },
+        { "slot": "Armor", "itemName": "Luminous Armour", "notes": "Radiating Orb on radiant damage" },
+        { "slot": "Helmet", "itemName": "Hood of the Weave", "notes": "+2 Spell DC" },
+        { "slot": "Gloves", "itemName": "Quickspell Gloves", "notes": "Sorcerous Sundries - cantrip as bonus" },
+        { "slot": "Boots", "itemName": "Disintegrating Night Walkers", "notes": "Sorcerous Sundries - Misty Step" },
+        { "slot": "Cloak", "itemName": "Cloak of the Weave", "notes": "Sorcerous Sundries - +1 DC" },
+        { "slot": "Amulet", "itemName": "Amulet of the Devout", "notes": "+2 DC, extra Channel Divinity" },
+        { "slot": "Ring 1", "itemName": "Coruscation Ring", "notes": "Radiating Orb on spell damage" },
+        { "slot": "Ring 2", "itemName": "Callous Glow Ring", "notes": "Extra radiant damage" }
       ]
     },
     "gameplayTips": "Necrotic damage powerhouse with Death Cleric's unique abilities • Wizard spell scribing for exclusive necromancy spells • Druid's Halo of Spores adds reaction damage • Cast multiple free Level 6 spells per combat, heal passively on kills",
@@ -1452,43 +1482,39 @@ export const IMPORTED_BG3_BUILDS: Omit<NewBG3Build, "authorId">[] = [
       }
     ],
     "equipment": {
+      "act1": [
+        { "slot": "Weapon", "itemName": "Mace +1", "notes": "Any +1 mace" },
+        { "slot": "Shield", "itemName": "Shield +1", "notes": "Basic shield for AC" },
+        { "slot": "Armor", "itemName": "Scale Mail", "notes": "Medium armor for AC" },
+        { "slot": "Helmet", "itemName": "Haste Helm", "notes": "Blighted Village - momentum at start" },
+        { "slot": "Gloves", "itemName": "Gloves of Power", "notes": "Goblin Camp - -1d4 to saves" },
+        { "slot": "Boots", "itemName": "Boots of Aid and Comfort", "notes": "Grymforge - temp HP on healing" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "+1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Amulet of Misty Step", "notes": "Underdark - mobility" },
+        { "slot": "Ring 1", "itemName": "Whispering Promise", "notes": "Emerald Grove - Bless on heal" },
+        { "slot": "Ring 2", "itemName": "Ring of Protection", "notes": "+1 AC and saves" }
+      ],
+      "act2": [
+        { "slot": "Weapon", "itemName": "Rapier +1", "notes": "Finesse for Bladesong" },
+        { "slot": "Armor", "itemName": "Luminous Armour", "notes": "Last Light - Radiating Orb" },
+        { "slot": "Helmet", "itemName": "Helmet of Arcane Acuity", "notes": "Moonrise - Arcane Acuity on weapon hits" },
+        { "slot": "Gloves", "itemName": "Luminous Gloves", "notes": "Last Light - Radiating Orb" },
+        { "slot": "Boots", "itemName": "Boots of Stormy Clamour", "notes": "Underdark - Reverberation on conditions" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "+1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Amulet of the Devout", "notes": "Moonrise - +2 DC" },
+        { "slot": "Ring 1", "itemName": "Coruscation Ring", "notes": "Last Light - Radiating Orb" },
+        { "slot": "Ring 2", "itemName": "Whispering Promise", "notes": "Bless on healing" }
+      ],
       "act3": [
-        {
-          "slot": "Equipment",
-          "itemName": "Duelist's Prerogative"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Helmet of Arcane Acuity"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Bhaalist Armour"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Luminous Gloves"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Boots of Stormy Clamour"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Thunderskin Cloak"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Coruscation Ring"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Whispering Promise"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Amulet of Greater Health"
-        }
+        { "slot": "Weapon", "itemName": "Duelist's Prerogative", "notes": "Lower City - legendary rapier, extra reaction" },
+        { "slot": "Armor", "itemName": "Bhaalist Armour", "notes": "Bhaal Temple - Aura of Murder" },
+        { "slot": "Helmet", "itemName": "Helmet of Arcane Acuity", "notes": "Arcane Acuity on weapon hits" },
+        { "slot": "Gloves", "itemName": "Luminous Gloves", "notes": "Radiating Orb on radiant damage" },
+        { "slot": "Boots", "itemName": "Boots of Stormy Clamour", "notes": "Reverberation on conditions" },
+        { "slot": "Cloak", "itemName": "Thunderskin Cloak", "notes": "Lower City - lightning resistance" },
+        { "slot": "Amulet", "itemName": "Amulet of Greater Health", "notes": "House of Hope - 23 CON" },
+        { "slot": "Ring 1", "itemName": "Coruscation Ring", "notes": "Radiating Orb on spell damage" },
+        { "slot": "Ring 2", "itemName": "Whispering Promise", "notes": "Bless on healing" }
       ]
     },
     "gameplayTips": "",
@@ -1585,47 +1611,42 @@ export const IMPORTED_BG3_BUILDS: Omit<NewBG3Build, "authorId">[] = [
       }
     ],
     "equipment": {
+      "act1": [
+        { "slot": "Weapon", "itemName": "Warhammer +1", "notes": "Any martial weapon" },
+        { "slot": "Shield", "itemName": "Shield +1", "notes": "+2 AC" },
+        { "slot": "Armor", "itemName": "Adamantine Splint Armour", "notes": "Grymforge - crit immunity" },
+        { "slot": "Helmet", "itemName": "Grymskull Helm", "notes": "Grymforge - crit immunity, fire resistance" },
+        { "slot": "Gloves", "itemName": "Gloves of Belligerent Skies", "notes": "Underdark - Reverberation on lightning/thunder" },
+        { "slot": "Boots", "itemName": "Boots of Stormy Clamour", "notes": "Underdark - Reverberation on conditions" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "+1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Amulet of Misty Step", "notes": "Underdark - mobility" },
+        { "slot": "Ring 1", "itemName": "Crusher's Ring", "notes": "Goblin Camp - movement on hit" },
+        { "slot": "Ring 2", "itemName": "Ring of Absolute Force", "notes": "Shattered Sanctum - Thunderwave" }
+      ],
+      "act2": [
+        { "slot": "Weapon", "itemName": "Warhammer +2", "notes": "Any good martial weapon" },
+        { "slot": "Shield", "itemName": "Sentinel Shield", "notes": "Moonrise - advantage on initiative" },
+        { "slot": "Armor", "itemName": "Adamantine Splint Armour", "notes": "Crit immunity" },
+        { "slot": "Helmet", "itemName": "Grymskull Helm", "notes": "Crit immunity, fire resistance" },
+        { "slot": "Gloves", "itemName": "Gloves of Belligerent Skies", "notes": "Reverberation on lightning/thunder" },
+        { "slot": "Boots", "itemName": "Watersparkers", "notes": "Last Light - create water on dash" },
+        { "slot": "Cloak", "itemName": "Vivacious Cloak", "notes": "Moonrise - temp HP on successful hits" },
+        { "slot": "Amulet", "itemName": "Blast Pendant", "notes": "Grymforge - extra thunder damage" },
+        { "slot": "Ring 1", "itemName": "Ring of Elemental Infusion", "notes": "Moonrise - elemental weapon" },
+        { "slot": "Ring 2", "itemName": "Callous Glow Ring", "notes": "Moonrise - radiant damage" }
+      ],
       "act3": [
-        {
-          "slot": "Equipment",
-          "itemName": "Lifebringer"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Adamantine Splint Armor"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Gloves of Belligerent Skies"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Watersparkers"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Vivacious Cloak"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Blast Pendant"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Killer's Sweetheart"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Ring of Elemental Infusion"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Devotee's Mace"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Sentinel Shield"
-        }
+        { "slot": "Weapon", "itemName": "Devotee's Mace", "notes": "Divine Intervention - healing aura" },
+        { "slot": "Backup", "itemName": "Lifebringer", "notes": "Death's Door heal" },
+        { "slot": "Shield", "itemName": "Sentinel Shield", "notes": "Advantage on initiative" },
+        { "slot": "Armor", "itemName": "Adamantine Splint Armour", "notes": "Crit immunity" },
+        { "slot": "Helmet", "itemName": "Helm of Balduran", "notes": "Wyrmway - crit immunity, heal per turn" },
+        { "slot": "Gloves", "itemName": "Gloves of Belligerent Skies", "notes": "Reverberation on lightning/thunder" },
+        { "slot": "Boots", "itemName": "Watersparkers", "notes": "Create water surfaces on dash" },
+        { "slot": "Cloak", "itemName": "Vivacious Cloak", "notes": "Temp HP on successful hits" },
+        { "slot": "Amulet", "itemName": "Blast Pendant", "notes": "Extra thunder damage" },
+        { "slot": "Ring 1", "itemName": "Killer's Sweetheart", "notes": "Bhaal Temple - auto-crit after kill" },
+        { "slot": "Ring 2", "itemName": "Ring of Elemental Infusion", "notes": "Elemental weapon" }
       ]
     },
     "gameplayTips": "",
@@ -1723,51 +1744,42 @@ export const IMPORTED_BG3_BUILDS: Omit<NewBG3Build, "authorId">[] = [
       }
     ],
     "equipment": {
+      "act1": [
+        { "slot": "Weapon", "itemName": "Mace +1", "notes": "Any simple weapon" },
+        { "slot": "Shield", "itemName": "Shield +1", "notes": "+2 AC" },
+        { "slot": "Armor", "itemName": "Scale Mail", "notes": "Medium armor" },
+        { "slot": "Helmet", "itemName": "Cap of Curing", "notes": "Emerald Grove - heal when using Inspiration" },
+        { "slot": "Gloves", "itemName": "Gloves of Power", "notes": "Goblin Camp - -1d4 to saves" },
+        { "slot": "Boots", "itemName": "Boots of Aid and Comfort", "notes": "Grymforge - +3 temp HP on heal" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "+1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Amulet of Misty Step", "notes": "Underdark - mobility" },
+        { "slot": "Ring 1", "itemName": "Whispering Promise", "notes": "Emerald Grove - Bless on healing" },
+        { "slot": "Ring 2", "itemName": "Ring of Protection", "notes": "+1 AC and saves" }
+      ],
+      "act2": [
+        { "slot": "Weapon", "itemName": "Staff of Arcane Blessing", "notes": "Last Light - Bless without concentration" },
+        { "slot": "Shield", "itemName": "Shield +2", "notes": "+2 AC" },
+        { "slot": "Armor", "itemName": "Luminous Armour", "notes": "Last Light - Radiating Orb on radiant" },
+        { "slot": "Helmet", "itemName": "Hood of the Weave", "notes": "Moonrise - +2 DC" },
+        { "slot": "Gloves", "itemName": "Hellrider's Pride", "notes": "Last Light - resistance on healing" },
+        { "slot": "Boots", "itemName": "Boots of Aid and Comfort", "notes": "Temp HP on heal" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "+1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Amulet of the Devout", "notes": "Moonrise - +2 DC, extra Channel" },
+        { "slot": "Ring 1", "itemName": "Whispering Promise", "notes": "Bless on healing" },
+        { "slot": "Ring 2", "itemName": "Callous Glow Ring", "notes": "Moonrise - radiant damage" }
+      ],
       "act3": [
-        {
-          "slot": "Equipment",
-          "itemName": "Whispering Promise"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Helm of Balduran"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Hellrider's Pride"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Luminous Armour"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Luminous Gloves"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Callous Glow Ring"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Staff of Arcane Blessing"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Markoheshkir"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Staff of Spell Power"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Cloak of Protection"
-        },
-        {
-          "slot": "Equipment",
-          "itemName": "Amulet of Greater Health"
-        }
+        { "slot": "Weapon", "itemName": "Staff of Spell Power", "notes": "Sorcerous Sundries - +1 DC, extra slots" },
+        { "slot": "Backup", "itemName": "Markoheshkir", "notes": "Sorcerous Sundries - legendary" },
+        { "slot": "Shield", "itemName": "Viconia's Walking Fortress", "notes": "Gauntlet of Shar - Reflective Shell" },
+        { "slot": "Armor", "itemName": "Luminous Armour", "notes": "Radiating Orb on radiant" },
+        { "slot": "Helmet", "itemName": "Helm of Balduran", "notes": "Wyrmway - crit immunity, heal per turn" },
+        { "slot": "Gloves", "itemName": "Hellrider's Pride", "notes": "Resistance on healing" },
+        { "slot": "Boots", "itemName": "Boots of Persistence", "notes": "House of Hope - Freedom of Movement" },
+        { "slot": "Cloak", "itemName": "Cloak of Protection", "notes": "+1 AC and saves" },
+        { "slot": "Amulet", "itemName": "Amulet of Greater Health", "notes": "House of Hope - 23 CON" },
+        { "slot": "Ring 1", "itemName": "Whispering Promise", "notes": "Bless on healing" },
+        { "slot": "Ring 2", "itemName": "Callous Glow Ring", "notes": "Extra radiant damage" }
       ]
     },
     "gameplayTips": "",

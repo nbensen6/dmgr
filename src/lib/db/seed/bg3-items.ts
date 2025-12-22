@@ -11,6 +11,13 @@ export interface BG3ItemSeed {
   effects: string[];
   location: string | null;
   act: number | null;
+  iconUrl?: string | null;
+}
+
+// Generate wiki icon URL from item name
+function getWikiIconUrl(name: string): string {
+  const formatted = name.replace(/'/g, "'").replace(/ /g, "_");
+  return `https://bg3.wiki/w/images/${formatted}_Icon.png`;
 }
 
 function slugify(name: string): string {
