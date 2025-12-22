@@ -78,7 +78,7 @@ export function ItemSelector({ slot, onSelect, onClose }: ItemSelectorProps) {
         if (rarityA !== rarityB) return rarityB - rarityA;
         return a.name.localeCompare(b.name);
       });
-  }, [data?.items, slotTypes, rarityFilter, activeAct, search]);
+  }, [data?.items, dbSlots, rarityFilter, activeAct, search]);
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80">
