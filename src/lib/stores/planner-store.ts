@@ -1,6 +1,7 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import { nanoid } from "nanoid";
+import { useEffect, useState } from "react";
 
 export interface AbilityScores {
   str: number;
@@ -30,6 +31,9 @@ export interface EquipmentByAct {
 export type ActiveAct = "act1" | "act2" | "act3";
 
 interface PlannerState {
+  // Hydration state for SSR safety
+  _hasHydrated: boolean;
+
   // Build identification
   buildId: string | null;
   buildName: string;
@@ -57,6 +61,9 @@ interface PlannerState {
 }
 
 interface PlannerActions {
+  // Hydration
+  setHasHydrated: (state: boolean) => void;
+
   // Build actions
   newBuild: () => void;
   loadBuild: (build: Partial<PlannerState>) => void;
@@ -118,6 +125,7 @@ export const usePlannerStore = create<PlannerState & PlannerActions>()(
   persist(
     (set, get) => ({
       // Initial state
+      _hasHydrated: false,
       buildId: null,
       buildName: "Untitled Build",
       raceId: null,
@@ -129,6 +137,9 @@ export const usePlannerStore = create<PlannerState & PlannerActions>()(
       equipment: createDefaultEquipment(),
       activeAct: "act1",
       isDirty: false,
+
+      // Hydration action
+      setHasHydrated: (state) => set({ _hasHydrated: state }),
 
       // Build actions
       newBuild: () =>
@@ -284,6 +295,9 @@ export const usePlannerStore = create<PlannerState & PlannerActions>()(
         equipment: state.equipment,
         activeAct: state.activeAct,
       }),
+      onRehydrateStorage: () => (state) => {
+        state?.setHasHydrated(true);
+      },
     }
   )
 );
@@ -313,4 +327,25 @@ export function canIncreaseAbility(scores: AbilityScores, ability: keyof Ability
 
   const testScores = { ...scores, [ability]: currentScore + 1 };
   return calculatePointBuyTotal(testScores) <= 27;
+}
+
+// Custom hook to wait for hydration - prevents SSR hydration mismatch
+export function usePlannerStoreHydrated() {
+  const [hydrated, setHydrated] = useState(false);
+
+  useEffect(() => {
+    // Wait for Zustand to rehydrate from localStorage
+    const unsubscribe = usePlannerStore.persist.onFinishHydration(() => {
+      setHydrated(true);
+    });
+
+    // Check if already hydrated
+    if (usePlannerStore.persist.hasHydrated()) {
+      setHydrated(true);
+    }
+
+    return () => unsubscribe();
+  }, []);
+
+  return hydrated;
 }

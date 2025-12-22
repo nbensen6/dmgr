@@ -2,17 +2,30 @@
 
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { Save, Share2, Plus } from "lucide-react";
-import { usePlannerStore } from "@/lib/stores/planner-store";
+import { Save, Share2, Plus, Loader2 } from "lucide-react";
+import { usePlannerStore, usePlannerStoreHydrated } from "@/lib/stores/planner-store";
 import { CharacterPanel } from "./character/CharacterPanel";
 import { EquipmentPanel } from "./equipment/EquipmentPanel";
 import { LevelProgressionBar } from "./progression/LevelProgressionBar";
 import { ShareModal } from "./actions/ShareModal";
 
 export function PlannerLayout() {
+  const hydrated = usePlannerStoreHydrated();
   const { buildName, setBuildName, isDirty, newBuild } = usePlannerStore();
   const [showShareModal, setShowShareModal] = useState(false);
   const [isEditing, setIsEditing] = useState(false);
+
+  // Show loading state until store is hydrated from localStorage
+  if (!hydrated) {
+    return (
+      <div className="min-h-[calc(100vh-3.5rem)] bg-[#0a0a0f] flex items-center justify-center">
+        <div className="text-center">
+          <Loader2 className="w-8 h-8 text-amber-500 animate-spin mx-auto mb-4" />
+          <p className="text-gray-400">Loading build planner...</p>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-[calc(100vh-3.5rem)] bg-[#0a0a0f]">

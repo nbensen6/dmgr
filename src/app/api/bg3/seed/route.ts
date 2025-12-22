@@ -8,6 +8,7 @@ import {
   bg3Skills,
   bg3Builds,
   bg3Items,
+  bg3Spells,
   users,
 } from "@/lib/db/schema";
 import {
@@ -20,6 +21,7 @@ import {
 } from "@/lib/db/seed/bg3-data";
 import { IMPORTED_BG3_BUILDS } from "@/lib/db/seed/imported-bg3-builds";
 import { BG3_ITEMS } from "@/lib/db/seed/bg3-items";
+import { BG3_SPELLS } from "@/lib/db/seed/bg3-spells";
 import { eq } from "drizzle-orm";
 
 // This is a development-only endpoint to seed BG3 data
@@ -44,6 +46,7 @@ export async function POST(request: NextRequest) {
       skills: 0,
       builds: 0,
       items: 0,
+      spells: 0,
     };
     const errors: string[] = [];
 
@@ -157,6 +160,16 @@ export async function POST(request: NextRequest) {
         results.items++;
       } catch (e) {
         errors.push(`Item ${item.name}: ${String(e)}`);
+      }
+    }
+
+    // Seed Spells
+    for (const spell of BG3_SPELLS) {
+      try {
+        await db.insert(bg3Spells).values(spell).onConflictDoNothing();
+        results.spells++;
+      } catch (e) {
+        errors.push(`Spell ${spell.name}: ${String(e)}`);
       }
     }
 

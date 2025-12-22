@@ -145,6 +145,57 @@ export function useBG3Feats() {
   });
 }
 
+// Spells
+interface SpellsResponse {
+  spells: {
+    id: string;
+    name: string;
+    level: number;
+    school: string;
+    castingTime: string | null;
+    range: string | null;
+    components: string | null;
+    duration: string | null;
+    concentration: boolean;
+    ritual: boolean;
+    description: string | null;
+    higherLevels: string | null;
+    iconUrl: string | null;
+    classes: string[] | null;
+  }[];
+  count: number;
+}
+
+interface SpellFilters {
+  class?: string;
+  maxLevel?: number;
+  level?: number;
+  school?: string;
+  search?: string;
+}
+
+export function useBG3Spells(filters: SpellFilters = {}) {
+  const params = new URLSearchParams();
+  if (filters.class) params.set("class", filters.class);
+  if (filters.maxLevel !== undefined) params.set("maxLevel", String(filters.maxLevel));
+  if (filters.level !== undefined) params.set("level", String(filters.level));
+  if (filters.school) params.set("school", filters.school);
+  if (filters.search) params.set("search", filters.search);
+
+  const queryString = params.toString();
+  const url = `/api/bg3/spells${queryString ? `?${queryString}` : ""}`;
+
+  return useQuery<SpellsResponse>({
+    queryKey: ["bg3-spells", filters],
+    queryFn: async () => {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error("Failed to fetch spells");
+      return res.json();
+    },
+    staleTime: 24 * 60 * 60 * 1000,
+  });
+}
+
 // Planner Builds
 interface PlannerBuildInput {
   id?: string;
