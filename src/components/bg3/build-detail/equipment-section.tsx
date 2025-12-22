@@ -2,7 +2,24 @@
 
 import { useState } from "react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Sword, Shield, Shirt, ChevronDown, ChevronUp } from "lucide-react";
+import {
+  Sword,
+  Shield,
+  Shirt,
+  ChevronDown,
+  ChevronUp,
+  Crown,
+  Hand,
+  Footprints,
+  CircleDot,
+  Gem,
+  Wand2,
+  Target,
+  Scroll,
+  Sparkles,
+  ExternalLink,
+  FlaskConical
+} from "lucide-react";
 import { useBG3Items } from "@/lib/hooks/use-bg3-planner";
 import type { BG3Equipment } from "@/types/bg3";
 
@@ -17,6 +34,17 @@ const RARITY_COLORS: { [key: string]: string } = {
   "very rare": "text-purple-400",
   "very_rare": "text-purple-400",
   legendary: "text-amber-400",
+};
+
+// Generate wiki URL from item name
+const getWikiUrl = (itemName: string): string => {
+  // Handle special cases where item name might have special characters
+  const formatted = itemName
+    .replace(/['']/g, "'")
+    .replace(/ /g, "_")
+    .replace(/\(spell\)/gi, "")
+    .trim();
+  return `https://bg3.wiki/wiki/${encodeURIComponent(formatted)}`;
 };
 
 export function EquipmentSection({ equipment }: EquipmentSectionProps) {
@@ -38,8 +66,25 @@ export function EquipmentSection({ equipment }: EquipmentSectionProps) {
 
   const getSlotIcon = (slot: string) => {
     const lowerSlot = slot.toLowerCase();
-    if (lowerSlot.includes("weapon")) return <Sword className="w-4 h-4" />;
+    // Weapons
+    if (lowerSlot.includes("melee") || lowerSlot === "weapon") return <Sword className="w-4 h-4" />;
+    if (lowerSlot.includes("ranged") || lowerSlot.includes("bow") || lowerSlot.includes("crossbow")) return <Target className="w-4 h-4" />;
+    if (lowerSlot.includes("staff")) return <Wand2 className="w-4 h-4" />;
+    if (lowerSlot.includes("offhand") && !lowerSlot.includes("shield")) return <Sword className="w-4 h-4" />;
+    // Defense
     if (lowerSlot.includes("shield")) return <Shield className="w-4 h-4" />;
+    if (lowerSlot.includes("armor") || lowerSlot.includes("armour")) return <Shirt className="w-4 h-4" />;
+    // Accessories
+    if (lowerSlot.includes("head") || lowerSlot.includes("helm") || lowerSlot.includes("hat") || lowerSlot.includes("circlet")) return <Crown className="w-4 h-4" />;
+    if (lowerSlot.includes("hand") || lowerSlot.includes("glove")) return <Hand className="w-4 h-4" />;
+    if (lowerSlot.includes("feet") || lowerSlot.includes("boot") || lowerSlot.includes("shoe")) return <Footprints className="w-4 h-4" />;
+    if (lowerSlot.includes("cloak") || lowerSlot.includes("cape") || lowerSlot.includes("mantle")) return <Scroll className="w-4 h-4" />;
+    if (lowerSlot.includes("amulet") || lowerSlot.includes("necklace")) return <Gem className="w-4 h-4" />;
+    if (lowerSlot.includes("ring")) return <CircleDot className="w-4 h-4" />;
+    // Special
+    if (lowerSlot.includes("consumable") || lowerSlot.includes("elixir") || lowerSlot.includes("potion")) return <FlaskConical className="w-4 h-4" />;
+    if (lowerSlot.includes("special")) return <Sparkles className="w-4 h-4" />;
+    // Default
     return <Shirt className="w-4 h-4" />;
   };
 
@@ -85,18 +130,7 @@ export function EquipmentSection({ equipment }: EquipmentSectionProps) {
                 key={index}
                 className="bg-[#0a0a0f] rounded-lg border border-gray-800 overflow-hidden"
               >
-                <button
-                  onClick={() => {
-                    const newExpanded = new Set(expandedItems);
-                    if (isExpanded) {
-                      newExpanded.delete(index);
-                    } else {
-                      newExpanded.add(index);
-                    }
-                    setExpandedItems(newExpanded);
-                  }}
-                  className="w-full flex items-start gap-3 p-3 text-left hover:bg-gray-900/50 transition-colors"
-                >
+                <div className="flex items-start gap-3 p-3">
                   <div className="w-8 h-8 rounded bg-amber-900/30 flex items-center justify-center text-amber-400 flex-shrink-0">
                     {getSlotIcon(item.slot)}
                   </div>
@@ -109,14 +143,37 @@ export function EquipmentSection({ equipment }: EquipmentSectionProps) {
                         </span>
                       )}
                     </div>
-                    <p className={`font-medium ${rarityColor}`}>{item.itemName}</p>
+                    <a
+                      href={getWikiUrl(item.itemName)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`font-medium ${rarityColor} hover:underline inline-flex items-center gap-1 group`}
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      {item.itemName}
+                      <ExternalLink className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
+                    </a>
+                    {item.notes && (
+                      <p className="text-sm text-gray-400 mt-1">{item.notes}</p>
+                    )}
                   </div>
                   {dbItem && dbItem.effects && dbItem.effects.length > 0 && (
-                    <div className="flex-shrink-0 text-gray-500">
+                    <button
+                      onClick={() => {
+                        const newExpanded = new Set(expandedItems);
+                        if (isExpanded) {
+                          newExpanded.delete(index);
+                        } else {
+                          newExpanded.add(index);
+                        }
+                        setExpandedItems(newExpanded);
+                      }}
+                      className="flex-shrink-0 text-gray-500 hover:text-white p-1 rounded hover:bg-gray-800 transition-colors"
+                    >
                       {isExpanded ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
-                    </div>
+                    </button>
                   )}
-                </button>
+                </div>
 
                 {isExpanded && dbItem && (
                   <div className="px-3 pb-3 pt-0 border-t border-gray-800 mt-0">
@@ -133,12 +190,14 @@ export function EquipmentSection({ equipment }: EquipmentSectionProps) {
                     {dbItem.location && (
                       <p className="text-xs text-gray-500 mt-2">📍 {dbItem.location}</p>
                     )}
-                  </div>
-                )}
-
-                {item.notes && !isExpanded && (
-                  <div className="px-3 pb-3 pt-0">
-                    <p className="text-sm text-gray-400">{item.notes}</p>
+                    <a
+                      href={getWikiUrl(item.itemName)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs text-blue-400 hover:text-blue-300 mt-2"
+                    >
+                      View on BG3 Wiki <ExternalLink className="w-3 h-3" />
+                    </a>
                   </div>
                 )}
               </div>
