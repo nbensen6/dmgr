@@ -1,9 +1,14 @@
-import { drizzle } from "drizzle-orm/neon-http";
-import { neon } from "@neondatabase/serverless";
+import { drizzle } from "drizzle-orm/node-postgres";
+import { Pool } from "pg";
 import * as schema from "./schema";
 
 const connectionString = process.env.DATABASE_URL;
 
-const sql = connectionString ? neon(connectionString) : null;
+const pool = connectionString
+  ? new Pool({
+      connectionString,
+      ssl: connectionString.includes('sslmode=disable') ? false : { rejectUnauthorized: false },
+    })
+  : null;
 
-export const db = sql ? drizzle(sql, { schema }) : null as any;
+export const db = pool ? drizzle(pool, { schema }) : null as any;
