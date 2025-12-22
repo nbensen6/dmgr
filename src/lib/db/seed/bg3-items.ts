@@ -200,18 +200,96 @@ const WEAPONS: BG3ItemSeed[] = [
   // Special
   { id: "nyrulna", name: "Nyrulna", type: "weapon", slot: "mainhand", rarity: "legendary", description: "Returning trident", effects: ["1d6+3 Piercing + 3 Thunder", "Returns after throw", "Immune to falling damage", "+3m movement"], location: "Circus of the Last Days", act: 3 },
   { id: "dwarven-thrower", name: "Dwarven Thrower", type: "weapon", slot: "mainhand", rarity: "very_rare", description: "Returning warhammer", effects: ["1d8+3 Bludgeoning", "Returns after throw", "+1d8 on throw (+2d8 vs Giants)", "Stun on throw"], location: "Lower City", act: 3 },
+  // Legendary weapons from builds
+  { id: "mourning-frost", name: "Mourning Frost", type: "weapon", slot: "mainhand", rarity: "legendary", description: "Powerful cold staff", effects: ["2d6 Cold damage", "+1 Cold damage per ray/bolt", "Frostbite on hit", "Heart of Ice: +1 Cold damage"], location: "Underdark (3 pieces)", act: 1 },
+  { id: "markoheshkir", name: "Markoheshkir", type: "weapon", slot: "mainhand", rarity: "legendary", description: "Legendary quarterstaff", effects: ["1d8+2 Bludgeoning", "+1 Spell Save DC", "+1 Spell Attack", "Kereska's Favor (element choice)", "Arcane Battery"], location: "Sorcerous Sundries", act: 3 },
+  { id: "baldurans-giantslayer", name: "Balduran's Giantslayer", type: "weapon", slot: "mainhand", rarity: "legendary", description: "Giant-slaying greatsword", effects: ["2d6+3 Slashing", "Double damage vs Large+", "Advantage vs Large+", "Giant Form (Grow)"], location: "Wyrmway", act: 3 },
+  { id: "bloodthirst", name: "Bloodthirst", type: "weapon", slot: "mainhand", rarity: "legendary", description: "Vampire dagger", effects: ["1d4+2 Piercing", "True Strike cantrip", "+1 Attack per Bhaal cultist killed", "Heal on kill"], location: "Bhaal Temple", act: 3 },
+  { id: "rhapsody", name: "Rhapsody", type: "weapon", slot: "mainhand", rarity: "legendary", description: "Murderous dagger", effects: ["1d4+3 Piercing", "+1 damage per creature killed", "+1 Spell Save DC per kill", "Sweet Bloodletting"], location: "Bhaal Temple", act: 3 },
+  { id: "gontr-mael", name: "Gontr Mael", type: "weapon", slot: "mainhand", rarity: "legendary", description: "Legendary longbow", effects: ["1d8+3 Piercing", "1d4 Thunder on hit", "Celestial Haste", "Promised Victory (Guiding Bolt)"], location: "Steel Watch Foundry", act: 3 },
+  { id: "titanstring-bow", name: "Titanstring Bow", type: "weapon", slot: "mainhand", rarity: "rare", description: "Strength-based bow", effects: ["1d8+2 Piercing", "Add STR modifier to damage", "Requires 18 STR for full bonus"], location: "Merchant", act: 2 },
+  { id: "duellists-prerogative", name: "Duelist's Prerogative", type: "weapon", slot: "mainhand", rarity: "legendary", description: "Elegant rapier", effects: ["1d8+3 Piercing", "Extra reaction", "+1d4 Necrotic (no offhand)", "Challenge to Duel"], location: "Wyrmway", act: 3 },
+  { id: "sorrow", name: "Sorrow", type: "weapon", slot: "mainhand", rarity: "rare", description: "Glaive of suffering", effects: ["1d10+2 Slashing", "Sorrowful Lash: +1 Psychic", "Gloom Infliction"], location: "Underdark", act: 1 },
+  { id: "devotees-mace", name: "Devotee's Mace", type: "weapon", slot: "mainhand", rarity: "rare", description: "Holy mace", effects: ["1d6+1 Bludgeoning", "Healing Incense Aura", "+1d8 Radiant to undead"], location: "Last Light Inn", act: 2 },
+  { id: "lifebringer", name: "Lifebringer", type: "weapon", slot: "mainhand", rarity: "rare", description: "Life-giving mace", effects: ["1d6+2 Bludgeoning", "+2 Temp HP on hit"], location: "Grymforge", act: 1 },
+  { id: "staff-of-cherished-necromancy", name: "Staff of Cherished Necromancy", type: "weapon", slot: "mainhand", rarity: "legendary", description: "Necromancy staff", effects: ["1d8+1 Bludgeoning", "Death kills grant +1 spell slot", "+1 Necromancy Spell DC", "Animate Dead without slots"], location: "Cazador's Palace", act: 3 },
+  { id: "staff-of-crones", name: "Staff of Crones", type: "weapon", slot: "mainhand", rarity: "rare", description: "Hag's staff", effects: ["1d8 Bludgeoning", "Ray of Sickness", "+2 damage to Nature spells"], location: "Auntie Ethel's Lair", act: 1 },
+  { id: "pale-oak", name: "Pale Oak", type: "weapon", slot: "mainhand", rarity: "legendary", description: "Druid's legendary staff", effects: ["1d8+3 Bludgeoning", "+1 Spell DC", "Shillelagh: Use WIS modifier", "Nature's Gift (random buff)"], location: "Act 2 Druid", act: 2 },
+  { id: "staff-of-arcane-blessing", name: "Staff of Arcane Blessing", type: "weapon", slot: "mainhand", rarity: "rare", description: "Blessing staff", effects: ["1d6 Bludgeoning", "Mystra's Blessing: +1d4 to saves/attacks for party"], location: "Last Light Inn", act: 2 },
+];
+
+// ADDITIONAL ARMOR FROM BUILDS
+const ADDITIONAL_ARMOR: BG3ItemSeed[] = [
+  { id: "armour-of-persistence", name: "Armour of Persistence", type: "armor", slot: "body", rarity: "rare", description: "Resistant armor", effects: ["AC 18", "Resistance to Slashing/Piercing/Bludgeoning", "Blade Ward reaction"], location: "Lower City", act: 3 },
+  { id: "armour-of-the-sporekeeper", name: "Armour of the Sporekeeper", type: "armor", slot: "body", rarity: "rare", description: "Poison-themed armor", effects: ["AC 12 + DEX", "Bibberbang Spores", "+1 CON saves", "Poison immunity"], location: "Underdark", act: 1 },
+  { id: "poisoners-robe", name: "Poisoner's Robe", type: "armor", slot: "body", rarity: "rare", description: "Poison enhancement robe", effects: ["AC 10 + DEX", "+1 Poison damage", "Poison Trails"], location: "Underdark", act: 1 },
+];
+
+// ADDITIONAL HEADWEAR FROM BUILDS
+const ADDITIONAL_HEADWEAR: BG3ItemSeed[] = [
+  { id: "covert-cowl", name: "Covert Cowl", type: "headwear", slot: "head", rarity: "rare", description: "Stealth hood", effects: ["+1 Initiative", "Critical hits blind targets", "Advantage on Stealth while obscured"], location: "House of Hope", act: 3 },
+  { id: "holy-lance-helm", name: "Holy Lance Helm", type: "headwear", slot: "head", rarity: "rare", description: "Divine helm", effects: ["+1 Spell Save DC", "Smite damage +1", "Divine Smite +1d6"], location: "Creche Y'llek", act: 1 },
+  { id: "mask-of-soul-perception", name: "Mask of Soul Perception", type: "headwear", slot: "head", rarity: "rare", description: "Perception mask", effects: ["+2 Attack vs creatures with souls", "Detect Thoughts", "+2 Initiative"], location: "Devil's Fee", act: 3 },
+  { id: "bonespike-helmet", name: "Bonespike Helmet", type: "headwear", slot: "head", rarity: "rare", description: "Aggressive helm", effects: ["+2 Unarmed damage", "Bone Spike: 2d6 Piercing on grapple"], location: "Bone Collector", act: 3 },
+];
+
+// ADDITIONAL GLOVES FROM BUILDS
+const ADDITIONAL_HANDWEAR: BG3ItemSeed[] = [
+  { id: "poisoners-gloves", name: "Poisoner's Gloves", type: "handwear", slot: "hands", rarity: "rare", description: "Poison gloves", effects: ["Poison damage +1d4 to weapon attacks", "Advantage on Poison checks"], location: "Underdark", act: 1 },
+];
+
+// ADDITIONAL BOOTS FROM BUILDS
+const ADDITIONAL_FOOTWEAR: BG3ItemSeed[] = [
+  { id: "boots-of-the-giants", name: "Boots of the Giants", type: "footwear", slot: "feet", rarity: "legendary", description: "Giant's boots", effects: ["+2 STR (max 23)", "Resistance to Bludgeoning/Slashing/Piercing while throwing"], location: "House of Hope", act: 3 },
+  { id: "boots-of-uninhibited-kushigo", name: "Boots of Uninhibited Kushigo", type: "footwear", slot: "feet", rarity: "very_rare", description: "Monk boots", effects: ["+2 Unarmed damage when not wearing armor", "Ki Restoration on melee kill"], location: "Moonrise Towers", act: 2 },
+  { id: "watersparkers", name: "Watersparkers", type: "footwear", slot: "feet", rarity: "rare", description: "Lightning boots", effects: ["Create water surface on movement", "+1 Lightning damage to wet targets"], location: "Grymforge", act: 1 },
+];
+
+// ADDITIONAL CLOAKS FROM BUILDS
+const ADDITIONAL_CLOAKS: BG3ItemSeed[] = [
+  { id: "thunderskin-cloak", name: "Thunderskin Cloak", type: "cloak", slot: "cloak", rarity: "rare", description: "Thunder cloak", effects: ["Thunder damage heals you", "Resistance to Thunder"], location: "Sorcerous Sundries", act: 3 },
+];
+
+// ADDITIONAL AMULETS FROM BUILDS
+const ADDITIONAL_AMULETS: BG3ItemSeed[] = [
+  { id: "blast-pendant", name: "Blast Pendant", type: "amulet", slot: "amulet", rarity: "rare", description: "Fire pendant", effects: ["+1d4 Fire damage when throwing", "Fire Resistance"], location: "Grymforge", act: 1 },
+  { id: "whispering-promise", name: "Whispering Promise", type: "amulet", slot: "amulet", rarity: "uncommon", description: "Blessing amulet", effects: ["When healing, target gains Bless (2 turns)"], location: "Underdark", act: 1 },
+];
+
+// ADDITIONAL RINGS FROM BUILDS
+const ADDITIONAL_RINGS: BG3ItemSeed[] = [
+  { id: "killers-sweetheart", name: "Killer's Sweetheart", type: "ring", slot: "ring", rarity: "legendary", description: "Assassin's ring", effects: ["Automatic Critical Hit after killing enemy (once per Long Rest)"], location: "Self-Same Trial", act: 2 },
+  { id: "risky-ring", name: "Risky Ring", type: "ring", slot: "ring", rarity: "rare", description: "High risk ring", effects: ["Advantage on all Attack Rolls", "Disadvantage on all Saving Throws"], location: "Lower City", act: 3 },
+  { id: "ring-of-flinging", name: "Ring of Flinging", type: "ring", slot: "ring", rarity: "uncommon", description: "Throwing ring", effects: ["+1d4 damage when throwing"], location: "Rosymorn Monastery", act: 1 },
+  { id: "resonance-stone", name: "Resonance Stone", type: "ring", slot: "ring", rarity: "rare", description: "Psychic ring", effects: ["+1d4 Psychic to unarmed attacks", "Psychic Dominance: End charm/frighten"], location: "Mind Flayer Colony", act: 2 },
+  { id: "poisoners-ring", name: "Poisoner's Ring", type: "ring", slot: "ring", rarity: "rare", description: "Poison ring", effects: ["+1d4 Poison damage", "Poison Immunity"], location: "Underdark", act: 1 },
+  { id: "ring-of-elemental-infusion", name: "Ring of Elemental Infusion", type: "ring", slot: "ring", rarity: "rare", description: "Elemental ring", effects: ["Weapon attacks deal +1d6 of last element you dealt"], location: "House of Hope", act: 3 },
+];
+
+// ADDITIONAL SHIELDS FROM BUILDS
+const ADDITIONAL_SHIELDS: BG3ItemSeed[] = [
+  { id: "viconias-walking-fortress", name: "Viconia's Walking Fortress", type: "shield", slot: "offhand", rarity: "legendary", description: "Legendary shield", effects: ["+3 AC", "Reflective Shell: Reflect projectiles", "Warding Bond", "Advantage vs spell saves"], location: "House of Grief", act: 3 },
+  { id: "sentinel-shield", name: "Sentinel Shield", type: "shield", slot: "offhand", rarity: "rare", description: "Vigilant shield", effects: ["+2 AC", "Advantage on Initiative", "Advantage on Perception"], location: "Grymforge", act: 1 },
 ];
 
 // Export all items
 export const BG3_ITEMS: BG3ItemSeed[] = [
   ...HEADWEAR,
+  ...ADDITIONAL_HEADWEAR,
   ...ARMOR,
+  ...ADDITIONAL_ARMOR,
   ...HANDWEAR,
+  ...ADDITIONAL_HANDWEAR,
   ...FOOTWEAR,
+  ...ADDITIONAL_FOOTWEAR,
   ...CLOAKS,
+  ...ADDITIONAL_CLOAKS,
   ...AMULETS,
+  ...ADDITIONAL_AMULETS,
   ...RINGS,
+  ...ADDITIONAL_RINGS,
   ...SHIELDS,
+  ...ADDITIONAL_SHIELDS,
   ...WEAPONS,
 ];
 
