@@ -1,8 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* DMGr.gg Color Palette */
+  --dmgr-midnight-violet: #2D2437;
+  --dmgr-twilight-indigo: #303462;
+  --dmgr-mauve-shadow: #64344D;
+  --dmgr-intense-cherry: #C02B37;
+  --dmgr-electric-aqua: #85EFF7;
+
+  --background: #2D2437;
+  --foreground: #e5e7eb;
 }
 
 @theme inline {
@@ -12,15 +19,8 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
-  background: var(--background);
+  background: var(--dmgr-midnight-violet);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }

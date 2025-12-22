@@ -1,0 +1,36 @@
+{
+  "colors": {
+    "intenseCherry": {
+      "name": "Intense Cherry",
+      "hex": "#C02B37",
+      "rgb": { "r": 192, "g": 43, "b": 55 }
+    },
+    "mauveShadow": {
+      "name": "Mauve Shadow",
+      "hex": "#64344D",
+      "rgb": { "r": 100, "g": 52, "b": 77 }
+    },
+    "electricAqua": {
+      "name": "Electric Aqua",
+      "hex": "#85EFF7",
+      "rgb": { "r": 133, "g": 239, "b": 247 }
+    },
+    "midnightViolet": {
+      "name": "Midnight Violet",
+      "hex": "#2D2437",
+      "rgb": { "r": 45, "g": 36, "b": 55 }
+    },
+    "twilightIndigo": {
+      "name": "Twilight Indigo",
+      "hex": "#303462",
+      "rgb": { "r": 48, "g": 52, "b": 98 }
+    }
+  },
+  "usage": {
+    "background": "midnightViolet (#2D2437)",
+    "surface": "twilightIndigo (#303462)",
+    "surfaceHover": "mauveShadow (#64344D)",
+    "accent": "intenseCherry (#C02B37)",
+    "highlight": "electricAqua (#85EFF7)"
+  }
+}
