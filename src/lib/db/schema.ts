@@ -781,6 +781,56 @@ export const bg3BuildsRelations = relations(bg3Builds, ({ one }) => ({
   }),
 }));
 
+// ==================== BG3 FEATS ====================
+
+export const bg3Feats = pgTable("bg3_feats", {
+  id: varchar("id", { length: 36 }).primaryKey(),
+  name: varchar("name", { length: 64 }).notNull().unique(),
+  description: text("description"),
+  prerequisites: json("prerequisites").$type<{
+    ability?: { [key: string]: number };
+    proficiency?: string[];
+  }>(),
+  benefits: json("benefits").$type<string[]>(),
+});
+
+// ==================== BG3 PLANNER BUILDS ====================
+
+export const bg3PlannerBuilds = pgTable("bg3_planner_builds", {
+  id: varchar("id", { length: 36 }).primaryKey(), // nanoid for URL
+  userId: varchar("user_id", { length: 36 }).references(() => users.id),
+  name: varchar("name", { length: 128 }).default("Untitled Build"),
+  raceId: varchar("race_id", { length: 36 }),
+  backgroundId: varchar("background_id", { length: 36 }),
+  origin: varchar("origin", { length: 64 }),
+  abilityScores: json("ability_scores").$type<{
+    str: number;
+    dex: number;
+    con: number;
+    int: number;
+    wis: number;
+    cha: number;
+  }>(),
+  skillProficiencies: json("skill_proficiencies").$type<string[]>(),
+  levelProgression: json("level_progression").$type<{
+    level: number;
+    classId: string;
+    subclassId?: string;
+    featId?: string;
+    asiChoices?: { ability: string; points: number }[];
+    spellsLearned?: string[];
+    notes?: string;
+  }[]>(),
+  equipment: json("equipment").$type<{
+    act1: { [slot: string]: string };
+    act2: { [slot: string]: string };
+    act3: { [slot: string]: string };
+  }>(),
+  createdAt: timestamp("created_at").defaultNow(),
+  updatedAt: timestamp("updated_at").defaultNow(),
+  expiresAt: timestamp("expires_at"), // 30 days for guest builds
+});
+
 // ==================== TYPE EXPORTS ====================
 
 export type User = typeof users.$inferSelect;
@@ -807,3 +857,6 @@ export type BG3Spell = typeof bg3Spells.$inferSelect;
 export type BG3Item = typeof bg3Items.$inferSelect;
 export type BG3Build = typeof bg3Builds.$inferSelect;
 export type NewBG3Build = typeof bg3Builds.$inferInsert;
+export type BG3Feat = typeof bg3Feats.$inferSelect;
+export type BG3PlannerBuild = typeof bg3PlannerBuilds.$inferSelect;
+export type NewBG3PlannerBuild = typeof bg3PlannerBuilds.$inferInsert;
