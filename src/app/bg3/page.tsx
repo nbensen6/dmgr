@@ -97,7 +97,7 @@ export default function BG3Page() {
                 <Link href="/bg3/builds">Browse Builds</Link>
               </Button>
               <Button size="lg" variant="outline" asChild>
-                <Link href="/bg3/walkthrough">Walkthrough</Link>
+                <Link href="/bg3/planner">Build Planner</Link>
               </Button>
             </div>
           </div>
