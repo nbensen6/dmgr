@@ -12,18 +12,19 @@ interface ItemSelectorProps {
   onClose: () => void;
 }
 
-const SLOT_TO_TYPE: { [key: string]: string[] } = {
-  head: ["headwear"],
+// Map equipment slot IDs to database slot values
+const SLOT_TO_DB_SLOT: { [key: string]: string[] } = {
+  head: ["head"],
   amulet: ["amulet"],
   cloak: ["cloak"],
-  armor: ["armor"],
-  hands: ["handwear"],
+  armor: ["body"],
+  hands: ["hands"],
   ring1: ["ring"],
   ring2: ["ring"],
-  feet: ["footwear"],
-  mainhand: ["weapon"],
-  offhand: ["shield", "weapon"],
-  ranged: ["weapon"],
+  feet: ["feet"],
+  mainhand: ["mainhand", "weapon"],
+  offhand: ["offhand", "shield"],
+  ranged: ["ranged"],
 };
 
 const RARITY_ORDER = ["common", "uncommon", "rare", "very rare", "legendary"];
@@ -40,7 +41,7 @@ export function ItemSelector({ slot, onSelect, onClose }: ItemSelectorProps) {
   const [rarityFilter, setRarityFilter] = useState<string>("");
   const { activeAct } = usePlannerStore();
 
-  const slotTypes = SLOT_TO_TYPE[slot] || [];
+  const dbSlots = SLOT_TO_DB_SLOT[slot] || [];
   const { data, isLoading } = useBG3Items();
 
   const filteredItems = useMemo(() => {
@@ -48,8 +49,8 @@ export function ItemSelector({ slot, onSelect, onClose }: ItemSelectorProps) {
 
     return data.items
       .filter((item) => {
-        // Filter by slot type
-        if (slotTypes.length > 0 && !slotTypes.includes(item.type)) return false;
+        // Filter by slot
+        if (dbSlots.length > 0 && item.slot && !dbSlots.includes(item.slot)) return false;
 
         // Filter by rarity
         if (rarityFilter && item.rarity !== rarityFilter) return false;
