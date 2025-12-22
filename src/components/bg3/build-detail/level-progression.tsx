@@ -10,7 +10,10 @@ interface LevelProgressionProps {
 }
 
 export function LevelProgression({ progression }: LevelProgressionProps) {
-  const [expandedLevels, setExpandedLevels] = useState<number[]>([1]);
+  // Expand all levels by default
+  const [expandedLevels, setExpandedLevels] = useState<number[]>(
+    () => progression?.map((p) => p.level) ?? []
+  );
 
   if (!progression || progression.length === 0) return null;
 
