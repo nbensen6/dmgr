@@ -1804,40 +1804,65 @@ export const IMPORTED_BG3_BUILDS: Omit<NewBG3Build, "authorId">[] = [
     },
     "levelProgression": [
       {
-        "level": 1
+        "level": 1,
+        "class": "Druid 1",
+        "notes": "Cantrips: Sacred Flame, Guidance. Focus on Faerie Fire and Guiding Bolt for Radiating Orb stacks."
       },
       {
-        "level": 2
+        "level": 2,
+        "class": "Druid 2",
+        "subclass": "Circle of the Land",
+        "notes": "Wild Shape, Natural Recovery. Land spells complement your control toolkit."
       },
       {
-        "level": 3
+        "level": 3,
+        "class": "Druid 3",
+        "notes": "Land: Underdark recommended for Faerie Fire. Stack Radiating Orb with concentration spells."
       },
       {
-        "level": 4
+        "level": 4,
+        "class": "Druid 4",
+        "notes": "Feat: Warcaster for concentration. Alternatively +2 WIS for spell save DC."
       },
       {
-        "level": 5
+        "level": 5,
+        "class": "Druid 5",
+        "notes": "Level 3 spells: Sleet Storm, Spirit Guardians (via Luminous gear). More Radiating Orb procs."
       },
       {
-        "level": 6
+        "level": 6,
+        "class": "Druid 6",
+        "notes": "Land's Stride - ignore difficult terrain. Great for positioning control spells."
       },
       {
-        "level": 7
+        "level": 7,
+        "class": "Druid 7",
+        "notes": "Level 4 spells: Wall of Fire, Polymorph. Excellent control options."
       },
       {
-        "level": 8
+        "level": 8,
+        "class": "Druid 8",
+        "notes": "Feat: Alert (+5 initiative) to cast control spells before enemies act."
       },
       {
-        "level": 9
+        "level": 9,
+        "class": "Druid 9",
+        "notes": "Level 5 spells: Insect Plague, Contagion. Devastating area control."
       },
       {
-        "level": 10
+        "level": 10,
+        "class": "Druid 10",
+        "notes": "Nature's Ward - immunity to poison/disease. Enhanced survivability."
       },
       {
-        "level": 11
+        "level": 11,
+        "class": "Druid 11",
+        "notes": "Level 6 spells: Sunbeam synergizes perfectly with Luminous gear for massive Radiating Orb stacks."
       },
       {
-        "level": 12
+        "level": 12,
+        "class": "Druid 12",
+        "notes": "Feat: Ability Score Improvement (+2 WIS to cap at 20) or Resilient (CON) for concentration."
       }
     ],
     "equipment": {
