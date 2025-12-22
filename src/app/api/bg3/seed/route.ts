@@ -129,13 +129,21 @@ export async function POST(request: NextRequest) {
       }
     }
 
-    // Seed Imported Builds from BG3 builds site
+    // Seed Imported Builds from BG3 builds site (update existing builds)
     for (const build of IMPORTED_BG3_BUILDS) {
       try {
         await db.insert(bg3Builds).values({
           ...build,
           authorId: systemUserId,
-        }).onConflictDoNothing();
+        }).onConflictDoUpdate({
+          target: bg3Builds.id,
+          set: {
+            levelProgression: build.levelProgression,
+            equipment: build.equipment,
+            abilityScores: build.abilityScores,
+            summary: build.summary,
+          },
+        });
         results.builds++;
       } catch (e) {
         errors.push(`Imported Build ${build.title}: ${String(e)}`);
