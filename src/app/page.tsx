@@ -22,6 +22,15 @@ const GAMES = [
     available: true,
     color: "from-amber-700 to-amber-900",
   },
+  {
+    id: "tft",
+    name: "Teamfight Tactics",
+    description: "Team comps, tier lists, and guides for Riot's auto battler.",
+    image: null,
+    href: "/tft",
+    available: true,
+    color: "from-[#C8AA6E] to-[#785A28]",
+  },
 ];
 
 export default function HomePage() {
